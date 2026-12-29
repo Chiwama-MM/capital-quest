@@ -1,0 +1,196 @@
+country_id,country,capital,continent
+1,Afghanistan,Kabul,Asia
+2,Albania,Tirana,Europe
+3,Algeria,Algiers,Africa
+4,Andorra,Andorra la Vella,Europe
+5,Angola,Luanda,Africa
+6,Antigua and Barbuda,Saint Johns,North America
+7,Argentina,Buenos Aires,South America
+8,Armenia,Yerevan,Asia
+9,Australia,Canberra,Oceania
+10,Austria,Vienna,Europe
+11,Azerbaijan,Baku,Asia
+12,Bahamas,Nassau,North America
+13,Bahrain,Manama,Asia
+14,Bangladesh,Dhaka,Asia
+15,Barbados,Bridgetown,North America
+16,Belarus,Minsk,Europe
+17,Belgium,Brussels,Europe
+18,Belize,Belmopan,North America
+19,Benin,Porto Novo,Africa
+20,Bhutan,Thimphu,Asia
+21,Bolivia,Sucre,South America
+22,Bosnia and Herzegovina,Sarajevo,Europe
+23,Botswana,Gaborone,Africa
+24,Brazil,Brasilia,South America
+25,Brunei,Bandar Seri Begawan,Asia
+26,Bulgaria,Sofia,Europe
+27,Burkina Faso,Ouagadougou,Africa
+28,Burundi,Gitega,Africa
+29,Cabo Verde,Praia,Africa
+30,Cambodia,Phnom Penh,Asia
+31,Cameroon,Yaounde,Africa
+32,Canada,Ottawa,North America
+33,Central African Republic,Bangui,Africa
+34,Chad,N'Djamena,Africa
+35,Chile,Santiago,South America
+36,China,Beijing,Asia
+37,Colombia,Bogota,South America
+38,Comoros,Moroni,Africa
+39,Democratic Republic of the Congo,Kinshasa,Africa
+40,Republic of the Congo,Brazzaville,Africa
+41,Costa Rica,San Jose,North America
+42,Cote dIvoire,Yamoussoukro,Africa
+43,Croatia,Zagreb,Europe
+44,Cuba,Havana,North America
+45,Cyprus,Nicosia,Europe
+46,Czech Republic,Prague,Europe
+47,Denmark,Copenhagen,Europe
+48,Djibouti,Djibouti,Africa
+49,Dominica,Roseau,North America
+50,Dominican Republic,Santo Domingo,North America
+51,Ecuador,Quito,South America
+52,Egypt,Cairo,Africa
+53,El Salvador,San Salvador,North America
+54,Equatorial Guinea,Malabo,Africa
+55,Eritrea,Asmara,Africa
+56,Estonia,Tallinn,Europe
+57,Eswatini,Mbabane,Africa
+58,Ethiopia,Addis Ababa,Africa
+59,Fiji,Suva,Oceania
+60,Finland,Helsinki,Europe
+61,France,Paris,Europe
+62,Gabon,Libreville,Africa
+63,Gambia,Banjul,Africa
+64,Georgia,Tbilisi,Asia
+65,Germany,Berlin,Europe
+66,Ghana,Accra,Africa
+67,Greece,Athens,Europe
+68,Grenada,Saint Georges,North America
+69,Guatemala,Guatemala City,North America
+70,Guinea,Conakry,Africa
+71,Guinea-Bissau,Bissau,Africa
+72,Guyana,Georgetown,South America
+73,Haiti,Port-au-Prince,North America
+74,Honduras,Tegucigalpa,North America
+75,Hungary,Budapest,Europe
+76,Iceland,Reykjavik,Europe
+77,India,New Delhi,Asia
+78,Indonesia,Jakarta,Asia
+79,Iran,Tehran,Asia
+80,Iraq,Baghdad,Asia
+81,Ireland,Dublin,Europe
+82,Israel,Jerusalem,Asia
+83,Italy,Rome,Europe
+84,Jamaica,Kingston,North America
+85,Japan,Tokyo,Asia
+86,Jordan,Amman,Asia
+87,Kazakhstan,Astana,Asia
+88,Kenya,Nairobi,Africa
+89,Kiribati,South Tarawa,Oceania
+90,North Korea,Pyongyang,Asia
+91,South Korea,Seoul,Asia
+92,Kuwait,Kuwait City,Asia
+93,Kyrgyzstan,Bishkek,Asia
+94,Laos,Vientiane,Asia
+95,Latvia,Riga,Europe
+96,Lebanon,Beirut,Asia
+97,Lesotho,Maseru,Africa
+98,Liberia,Monrovia,Africa
+99,Libya,Tripoli,Africa
+100,Liechtenstein,Vaduz,Europe
+101,Lithuania,Vilnius,Europe
+102,Luxembourg,Luxembourg,Europe
+103,Madagascar,Antananarivo,Africa
+104,Malawi,Lilongwe,Africa
+105,Malaysia,Putrajaya,Asia
+106,Maldives,Male,Asia
+107,Mali,Bamako,Africa
+108,Malta,Valletta,Europe
+109,Marshall Islands,Majuro,Oceania
+110,Mauritania,Nouakchott,Africa
+111,Mauritius,Port Louis,Africa
+112,Mexico,Mexico City,North America
+113,Micronesia,Palikir,Oceania
+114,Moldova,Chisinau,Europe
+115,Monaco,Monaco,Europe
+116,Mongolia,Ulaanbaatar,Asia
+117,Montenegro,Podgorica,Europe
+118,Morocco,Rabat,Africa
+119,Mozambique,Maputo,Africa
+120,Myanmar,Naypyidaw,Asia
+121,Namibia,Windhoek,Africa
+122,Nauru,Yaren,Oceania
+123,Nepal,Kathmandu,Asia
+124,Netherlands,Amsterdam,Europe
+125,New Zealand,Wellington,Oceania
+126,Nicaragua,Managua,North America
+127,Niger,Niamey,Africa
+128,Nigeria,Abuja,Africa
+129,North Macedonia,Skopje,Europe
+130,Norway,Oslo,Europe
+131,Oman,Muscat,Asia
+132,Pakistan,Islamabad,Asia
+133,Palau,Ngerulmud,Oceania
+134,Palestine,Ramallah,Asia
+135,Panama,Panama City,North America
+136,Papua New Guinea,Port Moresby,Oceania
+137,Paraguay,Asuncion,South America
+138,Peru,Lima,South America
+139,Philippines,Manila,Asia
+140,Poland,Warsaw,Europe
+141,Portugal,Lisbon,Europe
+142,Qatar,Doha,Asia
+143,Romania,Bucharest,Europe
+144,Russia,Moscow,Europe
+145,Rwanda,Kigali,Africa
+146,Saint Kitts and Nevis,Basseterre,North America
+147,Saint Lucia,Castries,North America
+148,Saint Vincent and the Grenadines,Kingstown,North America
+149,Samoa,Apia,Oceania
+150,San Marino,San Marino,Europe
+151,Sao Tome and Principe,Sao Tome,Africa
+152,Saudi Arabia,Riyadh,Asia
+153,Senegal,Dakar,Africa
+154,Serbia,Belgrade,Europe
+155,Seychelles,Victoria,Africa
+156,Sierra Leone,Freetown,Africa
+157,Singapore,Singapore,Asia
+158,Slovakia,Bratislava,Europe
+159,Slovenia,Ljubljana,Europe
+160,Solomon Islands,Honiara,Oceania
+161,Somalia,Mogadishu,Africa
+162,South Africa,Pretoria,Africa
+163,South Sudan,Juba,Africa
+164,Spain,Madrid,Europe
+165,Sri Lanka,Sri Jayawardenepura Kotte,Asia
+166,Sudan,Khartoum,Africa
+167,Suriname,Paramaribo,South America
+168,Sweden,Stockholm,Europe
+169,Switzerland,Bern,Europe
+170,Syria,Damascus,Asia
+171,Tajikistan,Dushanbe,Asia
+172,Tanzania,Dodoma,Africa
+173,Thailand,Bangkok,Asia
+174,Timor-Leste,Dili,Asia
+175,Togo,Lome,Africa
+176,Tonga,Nuku'alofa,Oceania
+177,Trinidad and Tobago,Port of Spain,North America
+178,Tunisia,Tunis,Africa
+179,Turkey,Ankara,Asia
+180,Turkmenistan,Ashgabat,Asia
+181,Tuvalu,Funafuti,Oceania
+182,Uganda,Kampala,Africa
+183,Ukraine,Kyiv,Europe
+184,United Arab Emirates,Abu Dhabi,Asia
+185,United Kingdom,London,Europe
+186,United States,Washington D.C.,North America
+187,Uruguay,Montevideo,South America
+188,Uzbekistan,Tashkent,Asia
+189,Vanuatu,Port Vila,Oceania
+190,Vatican City,Vatican City,Europe
+191,Venezuela,Caracas,South America
+192,Vietnam,Hanoi,Asia
+193,Yemen,Sanaa,Asia
+194,Zambia,Lusaka,Africa
+195,Zimbabwe,Harare,Africa
